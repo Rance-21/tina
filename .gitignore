@@ -38,21 +38,16 @@ logs/
 .venv
 build-release/
 
-ddns
 knowledge.md
 io_architecture_and_zerocopy.md
 docs/writev-performance.md
 tina_bench
-benchmark/sweep_20261119_220752
-benchmark/sweep_20261119_223619
-benchmark/sweep_20261119_224106
-benchmark/sweep_20261119_224333
-benchmark/sweep_20261120_170630
 
 cpu.data
 perf.data
 perf.data.old
 io.data
-
+worker-kernel.data
 sched.data
-sched.data
+*.data
+talk
